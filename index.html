@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Galdiano.com Informática</title>
+    
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <!-- Font Awesome Icons -->
+    <script src="https://kit.fontawesome.com/f45c247485.js" crossorigin="anonymous"></script>
+    
+    <style>
+        .nav-link {
+            color: red !important;
+        }
+        
+        body {
+            padding-top: 56px; /* Para compensar o navbar fixo */
+        }
+        
+        .carousel-item img {
+            height: 500px;
+            object-fit: cover;
+        }
+        
+        .card-img-top {
+            height: 250px;
+            object-fit: cover;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+        <div class="container-fluid">
+            <a class="navbar-brand text-danger" href="#">
+                <img src="imagens/logo.png" alt="Logo" width="40" height="40" class="d-inline-block align-text-middle" onerror="this.style.display='none'">
+                Galdiano.com Informática
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent"
+                aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="#">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#produtos">Produtos</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#servicos">Serviços</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#contato">Contato</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#sobre">Sobre</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Carrossel -->
+    <div id="carouselExampleIndicators" class="carousel slide" data-bs-ride="carousel">
+        <div class="carousel-indicators">
+            <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+            <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="1" aria-label="Slide 2"></button>
+            <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="2" aria-label="Slide 3"></button>
+            <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="3" aria-label="Slide 4"></button>
+        </div>
+        <div class="carousel-inner">
+            <div class="carousel-item active">
+                <img src="imagens/figura01.jpg" class="d-block w-100" alt="Tecnologia 1" onerror="this.src='https://via.placeholder.com/1200x500/0d6efd/ffffff?text=Tecnologia+e+Inovacao'">
+            </div>
+            <div class="carousel-item">
+                <img src="imagens/figura02.jpg" class="d-block w-100" alt="Tecnologia 2" onerror="this.src='https://via.placeholder.com/1200x500/198754/ffffff?text=Melhores+Produtos'">
+            </div>
+            <div class="carousel-item">
+                <img src="imagens/figura03.jpg" class="d-block w-100" alt="Tecnologia 3" onerror="this.src='https://via.placeholder.com/1200x500/dc3545/ffffff?text=Ofertas+Especiais'">
+            </div>
+            <div class="carousel-item">
+                <img src="imagens/figura04.jpg" class="d-block w-100" alt="Tecnologia 4" onerror="this.src='https://via.placeholder.com/1200x500/ffc107/000000?text=Atendimento+de+Qualidade'">
+            </div>
+        </div>
+        <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Anterior</span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="next">
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Próximo</span>
+        </button>
+    </div>
+
+    <!-- Grid Cards -->
+    <div class="container" id="produtos">
+        <h2 class="text-center my-5">Nossos Produtos</h2>
+        <div class="card-group my-3 mx-5">
+            <div class="card">
+                <img src="imagens/produto01.jpg" class="card-img-top" alt="Samsung A22" onerror="this.src='https://via.placeholder.com/300x250/0d6efd/ffffff?text=Samsung+A22'">
+                <div class="card-body">
+                    <h5 class="card-title">Celular Samsung A22</h5>
+                    <p class="card-text">Smartphone Samsung Galaxy A22 128 GB - Preto, 4G, Câmera Quadrupla 48MP + Selfie 13MP, RAM 4GB, Tela 6.4"</p>
+                </div>
+                <div class="card-footer">
+                    <small class="text-muted">Atualizado há 3 minutos</small>
+                </div>
+            </div>
+            <div class="card">
+                <img src="imagens/produto02.jpg" class="card-img-top" alt="Notebook Dell" onerror="this.src='https://via.placeholder.com/300x250/198754/ffffff?text=Notebook+Dell'">
+                <div class="card-body">
+                    <h5 class="card-title">Notebook Dell Inspiron</h5>
+                    <p class="card-text">Notebook Dell Inspiron 15 3000, Intel Core i5, 8GB RAM, SSD 256GB, Tela 15.6" Full HD, Windows 11</p>
+                </div>
+                <div class="card-footer">
+                    <small class="text-muted">Atualizado há 10 minutos</small>
+                </div>
+            </div>
+            <div class="card">
+                <img src="imagens/produto03.jpg" class="card-img-top" alt="Mouse Gamer" onerror="this.src='https://via.placeholder.com/300x250/dc3545/ffffff?text=Mouse+Gamer'">
+                <div class="card-body">
+                    <h5 class="card-title">Mouse Gamer RGB</h5>
+                    <p class="card-text">Mouse Gamer RGB 7200 DPI, 6 Botões Programáveis, Design Ergonômico, Iluminação LED Personalizável</p>
+                </div>
+                <div class="card-footer">
+                    <small class="text-muted">Atualizado há 15 minutos</small>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-center text-white mt-5">
+        <!-- Grid container -->
+        <div class="container p-4">
+            <!-- Section: Social media -->
+            <section class="mb-4">
+                <!-- Facebook -->
+                <a class="btn btn-outline-light btn-floating m-1" href="#!" role="button">
+                    <i class="fab fa-facebook-f"></i>
+                </a>
+
+                <!-- Twitter -->
+                <a class="btn btn-outline-light btn-floating m-1" href="#!" role="button">
+                    <i class="fab fa-twitter"></i>
+                </a>
+
+                <!-- Google -->
+                <a class="btn btn-outline-light btn-floating m-1" href="#!" role="button">
+                    <i class="fab fa-google"></i>
+                </a>
+
+                <!-- Instagram -->
+                <a class="btn btn-outline-light btn-floating m-1" href="#!" role="button">
+                    <i class="fab fa-instagram"></i>
+                </a>
+
+                <!-- Linkedin -->
+                <a class="btn btn-outline-light btn-floating m-1" href="#!" role="button">
+                    <i class="fab fa-linkedin-in"></i>
+                </a>
+
+                <!-- Github -->
+                <a class="btn btn-outline-light btn-floating m-1" href="#!" role="button">
+                    <i class="fab fa-github"></i>
+                </a>
+            </section>
+            <!-- Section: Social media -->
+
+            <!-- Section: Text -->
+            <section class="mb-4">
+                <p>
+                    Galdiano.com Informática - Sua loja de tecnologia de confiança. 
+                    Oferecemos os melhores produtos e serviços em informática.
+                </p>
+            </section>
+            <!-- Section: Text -->
+
+            <!-- Section: Links -->
+            <section class="">
+                <div class="row">
+                    <div class="col-lg-3 col-md-6 mb-4 mb-md-0">
+                        <h5 class="text-uppercase">Produtos</h5>
+                        <ul class="list-unstyled mb-0">
+                            <li><a href="#!" class="text-white">Notebooks</a></li>
+                            <li><a href="#!" class="text-white">Smartphones</a></li>
+                            <li><a href="#!" class="text-white">Periféricos</a></li>
+                            <li><a href="#!" class="text-white">Acessórios</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="col-lg-3 col-md-6 mb-4 mb-md-0">
+                        <h5 class="text-uppercase">Serviços</h5>
+                        <ul class="list-unstyled mb-0">
+                            <li><a href="#!" class="text-white">Manutenção</a></li>
+                            <li><a href="#!" class="text-white">Consultoria</a></li>
+                            <li><a href="#!" class="text-white">Suporte Técnico</a></li>
+                            <li><a href="#!" class="text-white">Instalação</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="col-lg-3 col-md-6 mb-4 mb-md-0">
+                        <h5 class="text-uppercase">Empresa</h5>
+                        <ul class="list-unstyled mb-0">
+                            <li><a href="#!" class="text-white">Sobre Nós</a></li>
+                            <li><a href="#!" class="text-white">Contato</a></li>
+                            <li><a href="#!" class="text-white">Trabalhe Conosco</a></li>
+                            <li><a href="#!" class="text-white">Blog</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="col-lg-3 col-md-6 mb-4 mb-md-0">
+                        <h5 class="text-uppercase">Contato</h5>
+                        <ul class="list-unstyled mb-0">
+                            <li><i class="fas fa-home me-2"></i> São Paulo, SP</li>
+                            <li><i class="fas fa-envelope me-2"></i> contato@galdiano.com</li>
+                            <li><i class="fas fa-phone me-2"></i> (11) 1234-5678</li>
+                            <li><i class="fas fa-print me-2"></i> (11) 1234-5679</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+            <!-- Section: Links -->
+        </div>
+        <!-- Grid container -->
+
+        <!-- Copyright -->
+        <div class="text-center p-3" style="background-color: rgba(0, 0, 0, 0.2);">
+            © 2025 Copyright: Galdiano.com Informática - Todos os direitos reservados
+        </div>
+        <!-- Copyright -->
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
